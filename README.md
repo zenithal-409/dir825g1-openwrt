@@ -6,7 +6,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white) ![OpenWrt](https://img.shields.io/badge/OpenWrt-00B5E2?logo=openwrt&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
 
-[![Stars](https://img.shields.io/github/stars/adineo-cmd/dir825g1-openwrt?style=flat&logo=github&label=stars)](https://github.com/adineo-cmd/dir825g1-openwrt/stargazers) [![Last commit](https://img.shields.io/github/last-commit/adineo-cmd/dir825g1-openwrt?style=flat)](https://github.com/adineo-cmd/dir825g1-openwrt/commits)
+[![Stars](https://img.shields.io/github/stars/zenithal-409/dir825g1-openwrt?style=flat&logo=github&label=stars)](https://github.com/zenithal-409/dir825g1-openwrt/stargazers) [![Last commit](https://img.shields.io/github/last-commit/zenithal-409/dir825g1-openwrt?style=flat)](https://github.com/zenithal-409/dir825g1-openwrt/commits)
 
 [Quick start](#quick-start) · [How it works](#how-it-works) · [Features](#features)
 
